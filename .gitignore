@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Data & trained models (large — not versioned)
+data/
+runs/
+weights/
+*.pt
+*.onnx
+*.tflite
+*.ncnn.*
+*.hef
+
+# OS
+.DS_Store
+Thumbs.db
